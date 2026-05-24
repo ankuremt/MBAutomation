@@ -1,0 +1,41 @@
+# Ignore IDE-specific files
+/.classpath
+/.project
+/.settings/
+.idea/
+*.iml
+
+# Ignore build output
+/target/
+/bin/
+/out/
+
+# Ignore logs and reports
+*.log
+/logs/
+/reports/
+/test-output/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore environment/config files
+*.env
+*.properties.local
+
+# Ignore temporary files
+*.tmp
+*.swp
+*.bak
+
+# Ignore dependency caches
+/.gradle/
+/.mvn/wrapper/maven-wrapper.jar
+
+# Ignore screenshots
+/screenshots/
+
+# Ignore any personal files
+*.orig
+*.retry

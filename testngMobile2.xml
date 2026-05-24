@@ -1,0 +1,23 @@
+<suite name="AutomationSuite">
+<parameter name="SendEmail" value="true"/>
+	<listeners>
+		<listener class-name="listeners.TestListener" />
+		<listener class-name="listeners.RetryListener" />
+
+	</listeners>
+
+	<test name="MsiteTestSuite">
+		<classes>
+		<class name="MsiteTestCases.MsiteHompageTest" />
+			 <class name="MsiteTestCases.MsitePGTest" />
+			<class name="MsiteTestCases.MsitePlotSRPTest" />
+			<class name="MsiteTestCases.MsitePlotLDPTest" />
+			<class name="MsiteTestCases.MsiteCommercialHomePageTest" />
+			<class name="MsiteTestCases.MsiteCommercialLDPPageTest" />
+			<class name="MsiteTestCases.MsiteCommercialSRPBuyTest" />
+			<class name="MsiteTestCases.MsiteCommercialSRPRentTest" /> 
+
+		</classes>
+
+	</test>
+</suite>

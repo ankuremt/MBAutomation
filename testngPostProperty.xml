@@ -1,0 +1,18 @@
+<suite name="AutomationSuite">
+<parameter name="SendEmail" value="true"/>
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+        <listener class-name="listeners.RetryListener" />
+        
+    </listeners>
+
+    <test name="PostPropertyTestSuite">
+        <classes>
+            <class name="agentPostProperty.AgentPostPropertyTest"/> 
+            <class name="agentPostProperty.BuilderPostPropertyTest"/> 
+            <class name="agentPostProperty.SubUserPostPropertyTest"/>
+            <class name="agentPostProperty.OwnerPostPropertyTest"/>
+        </classes>
+        
+    </test>
+</suite>

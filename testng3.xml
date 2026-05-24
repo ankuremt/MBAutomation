@@ -1,0 +1,43 @@
+<suite name="AutomationSuite">
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+        <listener class-name="listeners.RetryListener" />
+        
+    </listeners>
+
+    <test name="HomepageTestSuite">
+        <classes>
+            <class name="search_testcases.HomepageTest"/>
+            <class name="search_testcases.PlotHomepageTest"/>
+            <class name="search_testcases.MB_SrpBuyTest"/>
+            <class name="search_testcases.MB_SrpRentTest"/>
+            <class name="search_testcases.MbLdpTest"/>
+            <class name="search_testcases.MBPlotSRPTest"/>
+            <class name="search_testcases.MbPlotLdpTest"/>
+            <class name="search_testcases.NewHomesPageTest"/>
+            <class name="search_testcases.CommercialRent"/>
+            <class name="search_testcases.CommercialBuy"/>
+            <class name="search_testcases.CommercialLDPTest"/>
+            <class name="search_testcases.PgTest"/>
+            
+
+           
+        </classes>        
+    </test>
+    
+        <!-- Android specific test -->
+    <test name="AndroidStickyTest">
+        <parameter name="platform" value="android"/>
+
+        <classes>
+            <class name="MsiteTestCases.MobileLdpTest">
+                <methods>
+                    <include name="verifyStickyOpenAppMobile"/>
+                    
+                </methods>
+            </class>
+        </classes>
+
+    </test>
+
+</suite>

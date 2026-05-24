@@ -1,0 +1,26 @@
+<suite name="AutomationSuite">
+	<parameter name="SendEmail" value="true" />
+	<listeners>
+		<listener class-name="listeners.TestListener" />
+		<listener class-name="listeners.RetryListener" />
+
+		<test name="SearchWebPageTestSuite">
+			<classes>
+				<class name="search_testcases.HomepageTest" />
+				<class name="search_testcases.PlotHomepageTest" />
+				<class name="search_testcases.MB_SrpBuyTest" />
+				<class name="search_testcases.MB_SrpRentTest" />
+				<class name="search_testcases.MbLdpTest" />
+				<class name="search_testcases.MBPlotSRPTest" />
+				<class name="search_testcases.MbPlotLdpTest" />
+				<class name="search_testcases.NewHomesPageTest" />
+				<class name="search_testcases.CommercialRent" />
+				<class name="search_testcases.CommercialBuy" />
+				<class name="search_testcases.CommercialLDPTest" />
+				<class name="search_testcases.PgTest" />
+				<class name="SEO_Web.Seo_Web" />
+				<class name="Prime_TestCases.prime_test" />
+			</classes>
+		</test>
+	</listeners>
+</suite>

@@ -1,0 +1,17 @@
+<suite name="AutomationSuite">
+<parameter name="SendEmail" value="true"/>
+
+ <!-- Add environment parameter stg for staging and prod for production  -->
+    <parameter name="env" value="stg" />
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+        <listener class-name="listeners.RetryListener" />
+        
+    </listeners>
+
+    <test name="HomepageTestSuite">
+        <classes>
+            <class name="search_testcases.ContactTest"/>
+        </classes>
+    </test>
+</suite>
